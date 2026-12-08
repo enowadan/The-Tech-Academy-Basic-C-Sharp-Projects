@@ -1,8 +1,10 @@
 using System;
 using System.Globalization;
 
+// Define the class that contains the shipping quote application.
 class Program
 {
+    // Start the console application and execute the shipping quote workflow.
     static void Main(string[] args)
     {
         // Display the welcome message.
@@ -50,8 +52,5 @@ class Program
 
         // Display the thank-you message.
         Console.WriteLine("Thank you!");
-
-        // Keep the console window open until a key is pressed.
-        Console.ReadKey();
     }
 }
